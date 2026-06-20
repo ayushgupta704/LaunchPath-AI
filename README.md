@@ -1,5 +1,5 @@
 # 🧭 Builder Compass AI
-
+Deploy Running : https://launchpath-ai.streamlit.app/
 **Tagline:** "AI Project Manager for Hackathon Teams"
 
 Builder Compass AI is a production-ready hackathon copilot designed to help builders avoid common pitfalls, discover relevant resources, and maximize their submission success. It acts as a Staff Engineer in your pocket, telling you exactly what to do next.
