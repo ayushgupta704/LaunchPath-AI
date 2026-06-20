@@ -19,7 +19,7 @@ Builder Compass AI is a production-ready hackathon copilot designed to help buil
 
 - **Frontend:** Streamlit (Python)
 - **Backend:** FastAPI (Python)
-- **AI Layer:** Google Gemini API (gemini-2.0-flash)
+- **AI Layer:** Groq API
 - **Data Layer:** JSON File-based storage (for rapid MVP deployment)
 
 ## 📦 Project Structure
