@@ -27,3 +27,7 @@ app.include_router(routes.router)
 @app.get("/")
 def read_root():
     return {"message": "Welcome to the Builder Compass AI API"}
+
+@app.get("/healthz")
+def health_check():
+    return {"status": "healthy"}
