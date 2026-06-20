@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / secrets
+.env
+
+# Pytest / cache
+.pytest_cache/
+.ipynb_checkpoints/
+
+# System / IDE config
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Gemini / AGY configurations & documentation
+.gemini/
+*gemini*
+*.gemini
+*.md.gemini

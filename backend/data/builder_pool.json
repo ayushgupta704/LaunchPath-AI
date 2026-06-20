@@ -1,0 +1,92 @@
+[
+  {
+    "id": "t1",
+    "team_name": "Team Alpha (Agents)",
+    "category": "Agentic AI",
+    "needed_skills": ["Python", "LangChain"],
+    "current_readiness": 45,
+    "description": "Building an autonomous travel agent.",
+    "venue_location": "Lounge B, Table 4"
+  },
+  {
+    "id": "t2",
+    "team_name": "Visionary Devs",
+    "category": "Computer Vision",
+    "needed_skills": ["PyTorch", "React"],
+    "current_readiness": 30,
+    "description": "Real-time gesture recognition for disabled users.",
+    "venue_location": "Workshop Room C"
+  },
+  {
+    "id": "t3",
+    "team_name": "Data Wizards",
+    "category": "Data Science",
+    "needed_skills": ["FastAPI", "PostgreSQL"],
+    "current_readiness": 65,
+    "description": "Predictive analytics for retail supply chains.",
+    "venue_location": "Main Stage, Left Wing"
+  },
+  {
+    "id": "t4",
+    "team_name": "Green Code",
+    "category": "Sustainability",
+    "needed_skills": ["React Native", "Firebase"],
+    "current_readiness": 20,
+    "description": "Tracking personal carbon footprints via mobile.",
+    "venue_location": "Lounge A, Table 12"
+  },
+  {
+    "id": "t5",
+    "team_name": "Safety First AI",
+    "category": "AI Safety",
+    "needed_skills": ["Python", "Adversarial Robustness"],
+    "current_readiness": 50,
+    "description": "Red-teaming LLMs for prompt injection vulnerabilities.",
+    "venue_location": "Partner Lounge, Area 1"
+  },
+  {
+    "id": "t6",
+    "team_name": "Web3 Warriors",
+    "category": "Blockchain",
+    "needed_skills": ["Solidity", "TypeScript"],
+    "current_readiness": 40,
+    "description": "Decentralized identity for AI agents.",
+    "venue_location": "Workshop Room B"
+  },
+  {
+    "id": "t7",
+    "team_name": "Health Companion",
+    "category": "Healthcare",
+    "needed_skills": ["Flutter", "FastAPI"],
+    "current_readiness": 55,
+    "description": "AI-powered symptom checker for rural areas.",
+    "venue_location": "Lounge B, Table 2"
+  },
+  {
+    "id": "t8",
+    "team_name": "Creative Spark",
+    "category": "Generative Art",
+    "needed_skills": ["Stable Diffusion", "Vue.js"],
+    "current_readiness": 75,
+    "description": "Collaborative art platform for global muralists.",
+    "venue_location": "Main Stage, Right Wing"
+  },
+  {
+    "id": "t9",
+    "team_name": "EduBots",
+    "category": "Education",
+    "needed_skills": ["Python", "Groq API"],
+    "current_readiness": 15,
+    "description": "Personalized tutoring agents for primary students.",
+    "venue_location": "Lounge A, Table 5"
+  },
+  {
+    "id": "t10",
+    "team_name": "Nexus Hub",
+    "category": "Networking",
+    "needed_skills": ["Next.js", "Supabase"],
+    "current_readiness": 60,
+    "description": "Real-time builder collaboration platform.",
+    "venue_location": "Workshop Room A"
+  }
+]

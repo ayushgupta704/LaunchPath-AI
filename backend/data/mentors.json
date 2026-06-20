@@ -1,0 +1,14 @@
+[
+  {
+    "id": "m1",
+    "name": "Jane Doe",
+    "expertise": ["Python", "FastAPI", "AI"],
+    "availability": "10:00 AM - 2:00 PM"
+  },
+  {
+    "id": "m2",
+    "name": "John Smith",
+    "expertise": ["React", "UI/UX", "Streamlit"],
+    "availability": "2:00 PM - 6:00 PM"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "category": "Hosting",
+    "name": "Railway",
+    "url": "https://railway.app",
+    "description": "Instant deployment platform for backend and databases."
+  },
+  {
+    "category": "Hosting",
+    "name": "Render",
+    "url": "https://render.com",
+    "description": "Unified cloud to build and run all your apps and websites."
+  },
+  {
+    "category": "Hosting",
+    "name": "Streamlit Community Cloud",
+    "url": "https://streamlit.io/cloud",
+    "description": "Deploy Streamlit apps directly from GitHub."
+  },
+  {
+    "category": "LLM Credits",
+    "name": "Google Gemini API",
+    "url": "https://aistudio.google.com/",
+    "description": "Powerful multimodal AI models."
+  },
+  {
+    "category": "LLM Credits",
+    "name": "OpenAI",
+    "url": "https://platform.openai.com/",
+    "description": "Industry standard LLM APIs."
+  },
+  {
+    "category": "Vector DB",
+    "name": "Pinecone",
+    "url": "https://www.pinecone.io/",
+    "description": "Fully managed vector database for AI apps."
+  },
+  {
+    "category": "Vector DB",
+    "name": "Qdrant",
+    "url": "https://qdrant.tech/",
+    "description": "Open-source Vector Database and Vector Search Engine."
+  }
+]

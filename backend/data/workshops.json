@@ -1,0 +1,92 @@
+[
+  {
+    "id": "w1",
+    "title": "Agentic Architecture with Google Cloud",
+    "topics": ["Agents", "GCP", "Architecture"],
+    "difficulty": "Intermediate",
+    "type": "Technical",
+    "day": "Day 2 - Integrate",
+    "venue": "Main Stage A"
+  },
+  {
+    "id": "w2",
+    "title": "AWS Bedrock & LangChain Integration",
+    "topics": ["LLMs", "AWS", "Integration"],
+    "difficulty": "Intermediate",
+    "type": "Technical",
+    "day": "Day 2 - Integrate",
+    "venue": "Workshop Room B"
+  },
+  {
+    "id": "w3",
+    "title": "Vector Search with MongoDB Atlas",
+    "topics": ["Database", "Vector DB", "RAG"],
+    "difficulty": "Beginner",
+    "type": "Technical",
+    "day": "Day 3 - Design",
+    "venue": "Partner Lounge"
+  },
+  {
+    "id": "w4",
+    "title": "UX Design for Agentic Apps",
+    "topics": ["UX", "Design", "User Experience"],
+    "difficulty": "Beginner",
+    "type": "Design",
+    "day": "Day 3 - Design",
+    "venue": "Main Stage A"
+  },
+  {
+    "id": "w5",
+    "title": "Pitching to Judges: Demo Day Prep",
+    "topics": ["Pitching", "Presentation"],
+    "difficulty": "Beginner",
+    "type": "Soft Skills",
+    "day": "Day 4 - Build (Evening)",
+    "venue": "Main Stage A"
+  },
+  {
+    "id": "w6",
+    "title": "Hackathon Kickoff & Onboarding Panel",
+    "topics": ["Networking", "Team Matching", "Intro"],
+    "difficulty": "Beginner",
+    "type": "Community",
+    "day": "Day 1 - Enable",
+    "venue": "Main Stage A"
+  },
+  {
+    "id": "w7",
+    "title": "Prompt Engineering & Guardrails Essentials",
+    "topics": ["LLMs", "Prompts", "Beginner"],
+    "difficulty": "Beginner",
+    "type": "Technical",
+    "day": "Day 1 - Enable",
+    "venue": "Workshop Room B"
+  },
+  {
+    "id": "w8",
+    "title": "Deploying Python APIs to Serverless Runners",
+    "topics": ["Deployment", "Uvicorn", "Railway"],
+    "difficulty": "Intermediate",
+    "type": "Technical",
+    "day": "Day 4 - Build",
+    "venue": "Workshop Room B"
+  },
+  {
+    "id": "w9",
+    "title": "Live Presentation Showcase & Judging Heuristics",
+    "topics": ["Judging", "Presentation", "Demo"],
+    "difficulty": "Beginner",
+    "type": "Soft Skills",
+    "day": "Day 5 - Demo",
+    "venue": "Main Arena"
+  },
+  {
+    "id": "w10",
+    "title": "Closing Ceremony & Hackathon Awards",
+    "topics": ["Closing", "Awards", "Networking"],
+    "difficulty": "Beginner",
+    "type": "Community",
+    "day": "Day 5 - Demo",
+    "venue": "Main Stage A"
+  }
+]
